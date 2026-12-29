@@ -1,12 +1,12 @@
 # 🟡 Community Browser CDN Build – JavaScript SDK Client Package
 
 This repository provides a **community-maintained, browser-ready distribution** of the npm module
-[`@aws-sdk/client-timestream-query`](https://www.npmjs.com/package/@aws-sdk/client-timestream-query/v/3.1197.0).
+[`@aws-sdk/client-timestream-query`](https://www.npmjs.com/package/@aws-sdk/client-timestream-query/v/3.1198.0).
 
 Refer to the links below for detailed documentation:
 - All Services - [https://cloud-sdk-builds.github.io](https://cloud-sdk-builds.github.io/)
 - @aws-sdk/client-timestream-query - [https://cloud-sdk-builds.github.io/?sdk=client-timestream-query](https://cloud-sdk-builds.github.io/?sdk=client-timestream-query)
-- @aws-sdk/client-timestream-query v3.1197.0 - [https://cloud-sdk-builds.github.io/?sdk=client-timestream-query&version=3.1197.0](https://cloud-sdk-builds.github.io/?sdk=client-timestream-query&version=3.1197.0)
+- @aws-sdk/client-timestream-query v3.1198.0 - [https://cloud-sdk-builds.github.io/?sdk=client-timestream-query&version=3.1198.0](https://cloud-sdk-builds.github.io/?sdk=client-timestream-query&version=3.1198.0)
 
 Each package is **automatically built and published to a CDN**, allowing developers to use the SDK client **directly in browsers** with **zero bundling or build steps**.
 
@@ -33,13 +33,13 @@ You can use this package directly in the browser via **jsDelivr** using an **imp
 CDN URL
 
 ```text
-https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-timestream-query@3.1197.0/index.min.mjs
+https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-timestream-query@3.1198.0/index.min.mjs
 ```
 
 SRI SHA Hash
 
 ```text
-sha384-BLkKkNFbT748bhTpHCZEVI85MfSt+yx7+i6a9hvNEpPoUpTgV9yWfTq2t85tvGqf
+sha384-RT4Fb4MyXmjfGN8cefxWJvN0ebRCx8yzqy462QvJtqTyUHN2TkS64Dur0bOWNvIm
 ```
 
 ### 📌 Latest Version
@@ -66,10 +66,10 @@ ImportMap
 <script type="importmap">
       {
         "imports": {
-            "@aws-sdk/client-timestream-query": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-timestream-query@3.1197.0/index.min.mjs"
+            "@aws-sdk/client-timestream-query": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-timestream-query@3.1198.0/index.min.mjs"
         },
           "integrity": {
-            "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-timestream-query@3.1197.0/index.min.mjs": "sha384-BLkKkNFbT748bhTpHCZEVI85MfSt+yx7+i6a9hvNEpPoUpTgV9yWfTq2t85tvGqf"
+            "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-timestream-query@3.1198.0/index.min.mjs": "sha384-RT4Fb4MyXmjfGN8cefxWJvN0ebRCx8yzqy462QvJtqTyUHN2TkS64Dur0bOWNvIm"
         }
       }
 </script>
@@ -86,10 +86,10 @@ Full Importmap Example
             <script type="importmap">
                   {
                     "imports": {
-                        "@aws-sdk/client-timestream-query": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-timestream-query@3.1197.0/index.min.mjs"
+                        "@aws-sdk/client-timestream-query": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-timestream-query@3.1198.0/index.min.mjs"
                     },
                       "integrity": {
-                        "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-timestream-query@3.1197.0/index.min.mjs": "sha384-BLkKkNFbT748bhTpHCZEVI85MfSt+yx7+i6a9hvNEpPoUpTgV9yWfTq2t85tvGqf"
+                        "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-timestream-query@3.1198.0/index.min.mjs": "sha384-RT4Fb4MyXmjfGN8cefxWJvN0ebRCx8yzqy462QvJtqTyUHN2TkS64Dur0bOWNvIm"
                     }
                   }
             </script>
@@ -156,7 +156,7 @@ Replace
 
 When using CDN builds in production environments:
 
-* Always pin to a specific version (`@3.1197.0`)
+* Always pin to a specific version (`@3.1198.0`)
 * Avoid using `latest` in production to prevent unexpected breaking changes
 
 ---
@@ -176,7 +176,7 @@ https://github.com/cloud-sdk-builds/.github/issues
 This distribution follows the license terms included in the repository:
 
 ```
-https://github.com/cloud-sdk-builds/client-timestream-query/blob/refs/tags/3.1197.0/LICENSE
+https://github.com/cloud-sdk-builds/client-timestream-query/blob/refs/tags/3.1198.0/LICENSE
 ```
 
 ---
